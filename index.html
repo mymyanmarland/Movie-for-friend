@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyaw Myo Naing - Streaming</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="scanlines"></div>
+
+    <header>
+        <div class="logo">&lt; Kyaw Myo Naing /&gt;</div>
+        <div class="search-box">
+            <input type="text" id="searchBar" placeholder="SEARCH DATABASE...">
+        </div>
+    </header>
+
+    <div class="container">
+        <h1 class="section-title">/// SYSTEM_READY /// SELECT_MOVIE</h1>
+        <div id="movie-grid" class="movie-grid"></div>
+    </div>
+
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span id="movieTitle">LOADING...</span>
+                <span class="close-btn" onclick="closeModal()">[X] CLOSE</span>
+            </div>
+
+            <div class="video-wrapper">
+                <iframe id="playerFrame" src="" allow="autoplay" allowfullscreen></iframe>
+            </div>
+
+            <div class="action-buttons">
+                <a id="downloadBtn" href="" class="btn-download" target="_blank">
+                    <i class="fa-solid fa-floppy-disk"></i> DOWNLOAD DATA
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
